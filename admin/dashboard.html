@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | IRONCORE FITNESS</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <h1>IRON<span>CORE</span></h1>
+                <p>FITNESS ADMIN</p>
+            </div>
+
+            <nav>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="members.html">Members</a>
+                <a href="memberships.html">Memberships</a>
+                <a href="enquiries.html">Enquiries</a>
+                <a href="reports.html">Reports</a>
+            </nav>
+
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+
+        </aside>
+
+        <main class="dashboard-content">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome to IRONCORE FITNESS Management System</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span id="adminName">Administrator</span>
+                </div>
+            </header>
+
+            <section class="dashboard-cards">
+
+                <div class="stat-card">
+                    <h3>Total Members</h3>
+                    <p id="totalMembers">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Memberships</h3>
+                    <p id="activeMemberships">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Enquiries</h3>
+                    <p id="totalEnquiries">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Payments</h3>
+                    <p id="pendingPayments">--</p>
+                </div>
+
+            </section>
+
+            <section class="dashboard-welcome">
+                <h3>Welcome to your Admin Workspace!</h3>
+                <p>
+                    Manage members, memberships, enquiries and gym
+                    operations from one central dashboard.
+                </p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
